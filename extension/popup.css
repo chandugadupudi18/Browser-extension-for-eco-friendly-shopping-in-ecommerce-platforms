@@ -1,0 +1,72 @@
+.scorewrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.score {
+    font-size: 24px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 8px;
+}
+
+.band {
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 999px;
+}
+
+.green {
+    background: #e6f6e9;
+    color: #137333;
+}
+
+.yellow {
+    background: #fff7db;
+    color: #a15c00;
+}
+
+.red {
+    background: #ffe8e6;
+    color: #b00020;
+}
+
+.alt {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+    margin: 8px 0;
+}
+
+.alt-img {
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex: 0 0 auto;
+}
+
+.img-ph {
+    background: #f1f1f1;
+    border: 1px solid #e5e5e5;
+}
+
+.alt-title {
+    font-weight: 600;
+}
+
+.alt-meta {
+    display: flex;
+    gap: 10px;
+    font-size: 12px;
+    color: #555;
+    margin-top: 2px;
+}
+
+.muted {
+    color: #777;
+    font-size: 12px;
+}

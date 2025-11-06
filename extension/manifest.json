@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Eco-Score & Greener Alternatives",
+  "version": "2.0.2",
+  "description": "Shows Eco-Score on product pages and a popup with higher-score, cheaper alternatives from a local dataset.",
+  "action": {
+    "default_title": "Eco-Score",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "storage", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"],
+      "css": ["inject.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "service_worker.js",
+    "type": "module"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "data/seed_products.json",
+        "coin-recieved-230517.mp3"      
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
